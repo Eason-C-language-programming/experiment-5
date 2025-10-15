@@ -18,9 +18,15 @@
     <ClInclude Include="LINK_LIST_H.h">
       <Filter>头文件</Filter>
     </ClInclude>
+    <ClInclude Include="DATA_LIST_H.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="a.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="b.c">
       <Filter>源文件</Filter>
     </ClCompile>
   </ItemGroup>

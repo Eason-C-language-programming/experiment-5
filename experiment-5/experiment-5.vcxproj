@@ -127,10 +127,12 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClInclude Include="DATA_LIST_H.h" />
     <ClInclude Include="LINK_LIST_H.h" />
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="a.c" />
+    <ClCompile Include="b.c" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
